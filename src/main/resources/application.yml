@@ -1,0 +1,25 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: consulta-sri-tarea
+
+  cache:
+    type: redis
+
+  data:
+    redis:
+      host: localhost
+      port: 6379
+      password:
+
+sri:
+  base-url: "https://srienlinea.sri.gob.ec"
+  contribuyente-existe: "/sri-catastro-sujeto-servicio-internet/rest/ConsolidadoContribuyente/existePorNumeroRuc?numeroRuc="
+  contribuyente-detalle: "/sri-catastro-sujeto-servicio-internet/rest/ConsolidadoContribuyente/obtenerPorNumerosRuc?ruc="
+  vehiculo-detalle: "/sri-matriculacion-vehicular-recaudacion-servicio-internet/rest/BaseVehiculo/obtenerPorNumeroPlacaOPorNumeroCampvOPorNumeroCpn?numeroPlacaCampvCpn="
+
+ant:
+  base-url: "https://consultaweb.ant.gob.ec"
+  licencia-path: "/PortalWEB/paginas/clientes/clp_grid_citaciones.jsp"
